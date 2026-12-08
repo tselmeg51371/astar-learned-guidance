@@ -30,7 +30,7 @@
 
 ### Өөрийн компьютер дээр
 ```bash
-git clone https://github.com/USERNAME/astar-learned-guidance
+git clone https://github.com/tselmeg51371/astar-learned-guidance
 cd astar-learned-guidance
 pip install -r requirements.txt
 git clone https://github.com/airi-institute/transpath
