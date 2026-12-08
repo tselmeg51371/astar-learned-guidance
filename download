@@ -1,0 +1,9 @@
+# Үүсгэгддэг файлууд (run_all.sh дахин гаргана)
+data/
+fig/
+transpath/
+res_*.json
+results_tables.txt
+*.pt
+__pycache__/
+.ipynb_checkpoints/
